@@ -1,20 +1,20 @@
-# PetCut Data Deletion Request
+# BowlScan Data Deletion Request
 
-**Last Updated: May 06, 2026**
+**Last Updated: December 17, 2026**
 
 ---
 
 ## Overview
 
-PetCut operates on a **server-less architecture**. All your personal data — including pet profiles, analysis history, and label images — is stored **locally on your device only**. We do not retain any user data on our own servers.
+BowlScan stores your pet profiles and analysis history **locally on your device**. Label photos are sent over HTTPS to our server, which forwards them to AI providers (such as Google Gemini) for analysis. We do not retain label photos on our server after analysis is complete. Purchase tokens are sent to our server to verify purchases through Google Play Billing; we do not store your payment details. We also use Firebase Analytics for usage analytics and diagnostics, including the advertising ID for analytics purposes only, not for advertising or marketing.
 
 ---
 
 ## How to Delete Your Data
 
-### Option 1: Uninstall the App (Recommended)
+### Option 1: Uninstall the App
 
-Uninstalling PetCut from your device will **immediately and permanently delete all of your data**, including:
+Uninstalling BowlScan from your device will **permanently delete the data stored locally in the app**, including:
 
 - Pet profile information (name, species, breed, weight, age)
 - Analysis history (scan results, combo reports)
@@ -23,15 +23,13 @@ Uninstalling PetCut from your device will **immediately and permanently delete a
 
 **Steps (Android):**
 
-1. Long-press the PetCut app icon on your device's home screen
+1. Long-press the BowlScan app icon on your device's home screen
 2. Tap "Uninstall" or drag the app to the "Uninstall" area
 3. Confirm uninstall
 
-All locally stored data will be permanently removed from your device.
-
 ### Option 2: Email Request
 
-If you have specific data deletion requests or any privacy concerns, please contact us:
+To request deletion of data associated with your use of BowlScan, or if you have any privacy concerns, please contact us:
 
 📧 **Email:** [support@supplecut.com](mailto:support@supplecut.com)
 
@@ -43,21 +41,21 @@ We will respond within 7 business days.
 
 | Location | Data Retained |
 |---|---|
-| **Your device** | None — all data deleted on uninstall |
-| **Our servers** | None — PetCut does not operate any servers |
-| **Third-party AI services** | Inputs sent for processing are not permanently stored after analysis is complete, in accordance with each provider's data retention policies |
+| **Your device** | None — locally stored app data is deleted on uninstall |
+| **Our server** | Label photos are not retained after analysis is complete |
+| **Third-party services** | Data processed by Google Gemini, Firebase Analytics, and Google Play Billing is handled under each provider's data retention policies |
 
-For third-party AI service policies, see:
+For third-party service policies, see:
 
-- [Google AI Privacy Policy](https://policies.google.com/privacy)
-- [Anthropic Privacy Policy](https://www.anthropic.com/legal/privacy)
+- [Google Privacy Policy](https://policies.google.com/privacy)
+- [Firebase Privacy and Security](https://firebase.google.com/support/privacy)
 
 ---
 
 ## Related
 
-- [PetCut Privacy Policy](https://kaos1025.github.io/petcut-privacy/)
+- [BowlScan Privacy Policy](https://kaos1025.github.io/petcut-privacy/)
 
 ---
 
-© 2026 PetCut. All rights reserved.
+© 2026 BowlScan. All rights reserved.
